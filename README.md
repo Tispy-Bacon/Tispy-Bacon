@@ -21,7 +21,7 @@ I'm looking for **robotics / mechatronics internships and research positions**.
 |---|---|---|---|---|
 | 2026 | REBUILT | ANUBIS | Superstructure code and zone-based automated actions | 3rd-highest scoring robot at each event |
 | 2025 | REEFSCAPE | NESSIE / CORALTRON | Pair programming to learn WPILib | Top 10% worldwide |
-| 2024 | CRESCENDO | RHOPA | Ran the team's 3D printers for manufacturing | Decreased time needed to prototype |
+| 2024 | CRESCENDO | RHOPA | Ran the team's 3D printers for manufacturing | Cut prototype turnaround from days to hours |
 
 **Highlights**<br>
 ⁕ Designed camera mounts in Onshape for AprilTag localization from any angle<br>
