@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Titus Borchert
 
-<!--
-**Tispy-Bacon/Tispy-Bacon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Robotics student · Freshman, Engineering (Robotic Systems) @ Kettering University**
 
-Here are some ideas to get you started:
+I like building machines that move: competition robots, 3D printers, and anything with motors, sensors and code.
+I'm looking for **robotics / mechatronics internships and research positions**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⁕ Currently working on: Kettering VEX U robots (Kudos)<br>
+⁕ Currently learning: ROS 2, C++, autonomous path planning<br>
+⁕ Reach me: [LinkedIn](https://www.linkedin.com/in/titus-borchert-4683a43a6) · Borc1887@kettering.edu
+
+---
+
+## ⁕ Projects
+
+### FRC Team 3216: Missoula Robotics (2023–2026)
+
+**Role:** Programmer (2025–2026) · Manufacturing (2024)
+
+| Season | Game | Robot | What I did | Result |
+|---|---|---|---|---|
+| 2026 | REBUILT | ANUBIS | Superstructure code and zone-based automated actions | 3rd-highest scoring robot at each event |
+| 2025 | REEFSCAPE | NESSIE / CORALTRON | Pair programming to learn WPILib | Top 10% worldwide |
+| 2024 | CRESCENDO | RHOPA | Ran the team's 3D printers for manufacturing | RESULT OR DELETE |
+
+**Highlights**<br>
+⁕ Designed camera mounts in Onshape for AprilTag localization from any angle<br>
+⁕ Programmed zone-based automated actions in Java with WPILib<br>
+⁕ Team awards: Autonomous Award, Quality Award
+
+---
+
+### ⁕ Ender 3 → Voron Stealthburner Toolhead
+
+Upgraded a stock Creality Ender 3 with a Voron Stealthburner toolhead and Klipper.
+
+**What I did**<br>
+⁕ Printed and assembled the Stealthburner on the Ender itself<br>
+⁕ Rewired to a BTT SKR Mini E3 and switched the firmware to **Klipper**<br>
+⁕ Wired a CAN bus toolhead<br>
+⁕ Debugged a Revo PZ probe that wasn't triggering
+
+| | Stock | Upgraded |
+|---|---|---|
+| Print speed | ~50 mm/s | ___ mm/s |
+| Benchy time | ___ | ___ |
+
+---
+
+## ⁕ Skills
+
+**CAD:** Onshape · SolidWorks · Fusion 360<br>
+**Programming:** Java (WPILib) · Python · C++<br>
+**Fabrication:** 3D printing (FDM) · Power tools · Soldering / crimping<br>
+**Electronics:** Motor controllers (SPARK MAX, Talon FX) · CAN bus · Klipper
