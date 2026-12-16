@@ -21,12 +21,14 @@ I'm looking for **robotics / mechatronics internships and research positions**.
 |---|---|---|---|---|
 | 2026 | REBUILT | ANUBIS | Superstructure code and zone-based automated actions | 3rd-highest scoring robot at each event |
 | 2025 | REEFSCAPE | NESSIE / CORALTRON | Pair programming to learn WPILib | Top 10% worldwide |
-| 2024 | CRESCENDO | RHOPA | Ran the team's 3D printers for manufacturing | RESULT OR DELETE |
+| 2024 | CRESCENDO | RHOPA | Ran the team's 3D printers for manufacturing | Decreased time needed to prototype |
 
 **Highlights**<br>
 ⁕ Designed camera mounts in Onshape for AprilTag localization from any angle<br>
 ⁕ Programmed zone-based automated actions in Java with WPILib<br>
 ⁕ Team awards: Autonomous Award, Quality Award
+
+<img src="anubis.jpg" width="500" alt="ANUBIS, FRC Team 3216's 2026 robot">
 
 ---
 
@@ -42,8 +44,8 @@ Upgraded a stock Creality Ender 3 with a Voron Stealthburner toolhead and Klippe
 
 | | Stock | Upgraded |
 |---|---|---|
-| Print speed | ~50 mm/s | ___ mm/s |
-| Benchy time | ___ | ___ |
+| Print speed | ~50 mm/s | ~200 mm/s |
+| Benchy time | ~2 hours | ~40 minutes |
 
 ---
 
