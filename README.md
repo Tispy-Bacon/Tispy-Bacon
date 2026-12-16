@@ -47,6 +47,8 @@ Upgraded a stock Creality Ender 3 with a Voron Stealthburner toolhead and Klippe
 | Print speed | ~50 mm/s | ~200 mm/s |
 | Benchy time | ~2 hours | ~40 minutes |
 
+<img src="printer.gif" width="500" alt="First Benchy test">
+
 ---
 
 ## ⁕ Skills
