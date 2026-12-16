@@ -13,6 +13,21 @@ I'm looking for **robotics / mechatronics internships and research positions**.
 
 ## ⁕ Projects
 
+### Kettering VEX U: Team Kudos (2026–present)
+
+**Role:** Programmer
+
+| Competition | Date | Result |
+|---|---|---|
+| Maverick Meadow Showdown | December 2026 | Ranked 3 of 7,  Semifinalist, Inspire award |
+
+**What I did**<br>
+⁕ Wrote the autonomous routine in C++ with PROS<br>
+⁕ On the fly path generation using A-Star and used Ramsete to follow<br>
+⁕ Wrote the subsystem and superstructure code<br>
+
+<img src="transformers.jpg" width="500" alt="Team Kudos VEX U robot">
+
 ### FRC Team 3216: Missoula Robotics (2023–2026)
 
 **Role:** Programmer (2025–2026) · Manufacturing (2024)
